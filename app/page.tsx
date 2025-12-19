@@ -33,7 +33,13 @@ export default function LoginPage() {
       const response = await authAPI.login(email, password);
       const { data } = response.data;
 
-      setUser(data.user);
+      setUser({
+        id: data.user.id,
+        email: data.user.email,
+        name: data.user.name,
+        role: data.user.role,
+        tenantId: data.user.tenantId,
+      });
       setToken(data.token);
       initializeApiClient();
 

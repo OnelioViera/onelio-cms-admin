@@ -7,6 +7,7 @@ export interface User {
   email: string;
   name: string;
   role: 'admin' | 'editor' | 'viewer';
+  tenantId?: string; // Add this line
 }
 
 export interface AuthState {

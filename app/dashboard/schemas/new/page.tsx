@@ -84,6 +84,13 @@ export default function NewSchemaPage() {
       return;
     }
 
+    console.log('Submitting with:', {
+      tenantId: user?.tenantId,
+      name,
+      slug,
+      fields,
+    });
+
     try {
       setIsLoading(true);
       await schemaAPI.createSchema(user?.tenantId || '', {
