@@ -41,18 +41,23 @@ export default function DashboardLayout({
 
         <nav className="flex-1 mt-8 px-4 space-y-2">
           <Link href="/dashboard">
-            <Button variant="ghost" className="w-full justify-start hover:bg-amber-50">
+            <Button variant="ghost" className="w-full justify-start hover:bg-slate-50">
               📊 Dashboard
             </Button>
           </Link>
           <Link href="/dashboard/schemas">
-            <Button variant="ghost" className="w-full justify-start hover:bg-amber-50">
+            <Button variant="ghost" className="w-full justify-start hover:bg-slate-50">
               📋 Content Types
             </Button>
           </Link>
           <Link href="/dashboard/content">
-            <Button variant="ghost" className="w-full justify-start hover:bg-amber-50">
+            <Button variant="ghost" className="w-full justify-start hover:bg-slate-50">
               📝 Content
+            </Button>
+          </Link>
+          <Link href="/dashboard/users">
+            <Button variant="ghost" className="w-full justify-start hover:bg-slate-50">
+              👥 Users
             </Button>
           </Link>
         </nav>

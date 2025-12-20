@@ -103,3 +103,21 @@ export const contentAPI = {
     getApiClient().delete(`/content/${tenantId}/${contentTypeSlug}/${contentId}`),
 };
 
+// User API calls
+export const userAPI = {
+  listUsers: (tenantId: string) =>
+    getApiClient().get(`/users/${tenantId}`),
+  
+  getUser: (tenantId: string, userId: string) =>
+    getApiClient().get(`/users/${tenantId}/${userId}`),
+  
+  createUser: (tenantId: string, data: any) =>
+    getApiClient().post(`/users/${tenantId}`, data),
+  
+  updateUser: (tenantId: string, userId: string, data: any) =>
+    getApiClient().patch(`/users/${tenantId}/${userId}`, data),
+  
+  deleteUser: (tenantId: string, userId: string) =>
+    getApiClient().delete(`/users/${tenantId}/${userId}`),
+};
+
